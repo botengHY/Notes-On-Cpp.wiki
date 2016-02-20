@@ -1,1 +1,1 @@
-Test
+[The static variable](https://github.com/botengHY/Test/wiki/c++ notes)
