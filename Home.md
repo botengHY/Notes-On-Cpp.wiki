@@ -1,1 +1,1 @@
-[The 'static' keyword](https://github.com/botengHY/Test/wiki/The-'static'-keyword)
+[The 'static' keyword](https://github.com/botengHY/Notes-On-Cpp/wiki/The-static-keyword)
