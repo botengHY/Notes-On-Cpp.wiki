@@ -1,1 +1,1 @@
-[The static variable](https://github.com/botengHY/Test/wiki/c++ notes)
+[The 'static' keyword](https://github.com/botengHY/Test/wiki/The-'static'-keyword)
