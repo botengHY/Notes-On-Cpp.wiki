@@ -1,4 +1,4 @@
-The static  keyword mainly has three use contexts
+The `static` keyword mainly has three use contexts
 
 1. static variable in function
 Variable remain in memory until function exits. Static variables are stored in the DATA segment in memory. 
